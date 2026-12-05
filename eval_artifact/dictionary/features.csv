@@ -1,0 +1,12 @@
+id,name,definition,unit,source
+F1,queue_len,mean over reports of the per-report maximum queue depth across hops,packets,INT
+F2,queue_delta,population SD of the per-report maximum queue depth,packets,INT
+F3,hop_wait_time_ms,mean of (egress_ts - ingress_ts) over all hops of all reports,ms,INT
+F4,ts_gap_mean_ms,mean gap between consecutive sink egress timestamps; 500 if n<2,ms,INT
+F5,ts_gap_var,population variance of those gaps; 0 if n<3,ms^2,INT
+F6,pkt_rate_pps,reports in the window / 0.5 s,reports/s,header
+F7,syn_ack_ratio,"(SYN-without-ACK + 1) / (ACK + 1), TCP reports",ratio,header
+F8,ttl_var,population variance of IPv4 TTL at the sink,hops^2,header
+F9,src_ip_entropy,Shannon entropy of source addresses,bits,header
+F10,pkt_asymmetry,n / (n + reports sent by the destination in the window),ratio,header
+F11,hop_count,mean INT hop count per report,hops,INT

@@ -1,0 +1,4 @@
+# int-ddos-mn plus the explainer and plotting packages used by the revised
+# evaluation (ml/rev_*.py, ml/fig_revision.py). Built as int-ddos-eval:latest.
+FROM int-ddos-mn:latest
+RUN /root/p4-python-venv/bin/pip install --no-cache-dir "shap==0.48.*" matplotlib

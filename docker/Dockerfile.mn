@@ -1,0 +1,9 @@
+# int-ddos-lab-tf plus real Mininet, so the testbed runs through the Mininet
+# orchestrator (not hand-built namespaces) on the modern BMv2 1.15.7 from p4c.
+FROM int-ddos-lab-tf:latest
+RUN apt-get update && \
+    DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+        mininet iproute2 net-tools iputils-ping tcpdump && \
+    rm -rf /var/lib/apt/lists/*
+# Mininet's Python package into the project venv (uses the system mnexec).
+RUN /root/p4-python-venv/bin/pip install --no-cache-dir mininet || true

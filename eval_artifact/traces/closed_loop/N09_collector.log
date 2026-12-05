@@ -1,0 +1,3 @@
+P4Runtime: pipeline installed on s1, ready
+MITIGATE 10.0.1.3->10.0.2.2 (382.0 rps) install=1.183ms stage2=0.0ms
+collector-live-v3: 91 windows, 1 mitigations

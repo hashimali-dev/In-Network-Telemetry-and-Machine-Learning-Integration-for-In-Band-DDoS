@@ -1,0 +1,1 @@
+{"run": "M07", "policy": "gate", "kind": "udp", "pps": 1500, "harness": "mininet", "t_attack_cmd_epoch": 1794984958.8176816, "generator": "udpflood: 12001 packets in 8.0s (~1500 pps) to 10.0.2.2:80 [single source 10.0.1.3]"}

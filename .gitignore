@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# traffic captures and per-report traces are not released (see README)
+build/v3/runs/
+build/v2/*.csv
+build/v2/results_*/
+# public benchmark files are downloaded separately
+data/

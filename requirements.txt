@@ -1,0 +1,16 @@
+# Python packages of the revised evaluation (the Docker images in docker/ install the same).
+# The released models were saved with scikit-learn 1.9.1 and Keras 3.15.1 (TensorFlow 2.20);
+# load them with these versions.
+numpy
+pandas
+scipy
+joblib
+scikit-learn==1.9.1
+tensorflow-cpu==2.20.*
+shap==0.48.*
+matplotlib
+# testbed side (already in the p4lang/p4c image)
+scapy
+grpcio
+protobuf
+p4runtime

@@ -1,0 +1,39 @@
+{
+  "window_s": 0.5,
+  "min_reports_dataset": 2,
+  "min_reports_live": 3,
+  "rate_guard_reports_per_s": 150,
+  "stage2_confirm_threshold": 0.85,
+  "sequence_steps": 30,
+  "sequence_stride_eval": 30,
+  "stage1": {
+    "model": "RandomForestClassifier",
+    "n_estimators": 100,
+    "max_depth": 12,
+    "random_state": 42
+  },
+  "stage2": {
+    "model": "BiLSTM(64)-LSTM(32)-Dense(32)-softmax(4)",
+    "epochs": 20,
+    "batch": 32,
+    "optimizer": "Adam",
+    "validation_split_monitor_only": 0.15,
+    "seed": 0
+  },
+  "sflow_like_sampling": {
+    "one_in": 16,
+    "seed": 7
+  },
+  "cicddos2019": {
+    "cap_per_class": 15000,
+    "seed": 42,
+    "rf_binary": [
+      120,
+      18
+    ],
+    "rf_multi": [
+      120,
+      22
+    ]
+  }
+}

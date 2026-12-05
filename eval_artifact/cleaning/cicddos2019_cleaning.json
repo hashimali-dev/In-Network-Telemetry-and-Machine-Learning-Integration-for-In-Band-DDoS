@@ -1,0 +1,59 @@
+{
+  "n_raw": 1018226,
+  "raw_counts": {
+    "MSSQL": 289337,
+    "SYN": 244612,
+    "UDP": 193305,
+    "NETBIOS": 182684,
+    "LDAP": 96006,
+    "PORTMAP": 9351,
+    "BENIGN": 2834,
+    "UDPLAG": 97
+  },
+  "dedup": {
+    "exact_duplicates_removed": 840275,
+    "feature_vectors_with_conflicting_labels": 1360,
+    "duplicates_by_label": {
+      "MSSQL": 244742,
+      "SYN": 211009,
+      "NETBIOS": 181083,
+      "UDP": 101439,
+      "LDAP": 92722,
+      "PORTMAP": 9055,
+      "BENIGN": 188,
+      "UDPLAG": 37
+    },
+    "counts_after": {
+      "UDP": 91866,
+      "MSSQL": 44595,
+      "SYN": 33603,
+      "LDAP": 3284,
+      "BENIGN": 2646,
+      "NETBIOS": 1601,
+      "PORTMAP": 296,
+      "UDPLAG": 60
+    }
+  },
+  "inbound_by_label": {
+    "0": {
+      "BENIGN": 2246,
+      "LDAP": 36,
+      "MSSQL": 63,
+      "NETBIOS": 27,
+      "PORTMAP": 26,
+      "SYN": 168,
+      "UDP": 59,
+      "UDPLAG": 32
+    },
+    "1": {
+      "BENIGN": 588,
+      "LDAP": 95970,
+      "MSSQL": 289274,
+      "NETBIOS": 182657,
+      "PORTMAP": 9325,
+      "SYN": 244444,
+      "UDP": 193246,
+      "UDPLAG": 65
+    }
+  }
+}

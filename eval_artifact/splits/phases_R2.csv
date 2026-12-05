@@ -1,0 +1,23 @@
+run,seed,mode,phase,label,setting,duration_s,generator_report
+R2,202,standard,1,syn_flood,syn:pps=2552:spoof=off,6.09,synflood: 15308 packets in 6.0s (~2551 pps) to victim:80 [single source attacker]
+R2,202,standard,2,syn_flood,syn:pps=1611:spoof=on,6.06,synflood: 9665 packets in 6.0s (~1611 pps) to victim:80 [spoofed sources]
+R2,202,standard,3,benign,benign:rate=36,6.05,benign: 215 completed TCP sessions to victim:80
+R2,202,standard,4,mixed,mixed:benign=25+syn:pps=2376:spoof=off,8.5,benign: 3 completed TCP sessions to victim:80 | synflood: 14259 packets in 6.0s (~2376 pps) to victim:80 [single source attacker]
+R2,202,standard,5,udp_flood,udp:pps=2961:size=32:spoof=on,6.08,udpflood: 17760 packets in 6.0s (~2960 pps) to victim:80 [spoofed sources]
+R2,202,standard,6,benign,benign:rate=53,6.24,benign: 316 completed TCP sessions to victim:80
+R2,202,standard,7,udp_flood,udp:pps=2135:size=32:spoof=on,6.07,udpflood: 12807 packets in 6.0s (~2134 pps) to victim:80 [spoofed sources]
+R2,202,standard,8,benign,benign:rate=42,6.05,benign: 251 completed TCP sessions to victim:80
+R2,202,standard,9,syn_flood,syn:pps=1030:spoof=on,6.07,synflood: 6181 packets in 6.0s (~1030 pps) to victim:80 [spoofed sources]
+R2,202,standard,10,benign,benign:rate=60,6.07,benign: 358 completed TCP sessions to victim:80
+R2,202,standard,11,udp_reflect,reflect:port=389:size=180:pps=2006,6.06,udpflood: 12036 packets in 6.0s (~2006 pps) to victim:389 [spoofed sources]
+R2,202,standard,12,udp_reflect,reflect:port=53:size=512:pps=2144,6.07,udpflood: 12866 packets in 6.0s (~2144 pps) to victim:53 [spoofed sources]
+R2,202,standard,13,udp_flood,udp:pps=2648:size=32:spoof=on,6.06,udpflood: 15888 packets in 6.0s (~2648 pps) to victim:80 [spoofed sources]
+R2,202,standard,14,syn_flood,syn:pps=2430:spoof=on,6.07,synflood: 14581 packets in 6.0s (~2430 pps) to victim:80 [spoofed sources]
+R2,202,standard,15,udp_reflect,reflect:port=1434:size=1000:pps=2125,6.06,udpflood: 12749 packets in 6.0s (~2125 pps) to victim:1434 [spoofed sources]
+R2,202,standard,16,benign,benign:rate=38,6.04,benign: 227 completed TCP sessions to victim:80
+R2,202,standard,17,udp_flood,udp:pps=1625:size=32:spoof=off,6.08,udpflood: 9751 packets in 6.0s (~1625 pps) to victim:80 [single source attacker]
+R2,202,standard,18,syn_flood,syn:pps=2613:spoof=off,6.1,synflood: 15680 packets in 6.0s (~2613 pps) to victim:80 [single source attacker]
+R2,202,standard,19,udp_flood,udp:pps=947:size=32:spoof=on,6.06,udpflood: 5682 packets in 6.0s (~947 pps) to victim:80 [spoofed sources]
+R2,202,standard,20,syn_flood,syn:pps=1602:spoof=on,6.05,synflood: 9613 packets in 6.0s (~1602 pps) to victim:80 [spoofed sources]
+R2,202,standard,21,udp_reflect,reflect:port=123:size=440:pps=1743,6.06,udpflood: 10460 packets in 6.0s (~1743 pps) to victim:123 [spoofed sources]
+R2,202,standard,22,mixed,mixed:benign=25+syn:pps=2272:spoof=off,9.3,benign: 2 completed TCP sessions to victim:80 | synflood: 13633 packets in 6.0s (~2272 pps) to victim:80 [single source attacker]
